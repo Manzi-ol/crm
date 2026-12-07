@@ -67,3 +67,14 @@ Deals store a stage and value. `/pipeline` groups them in SQL, so the totals alw
 ---
 
 Built by [Manzi](https://github.com/Manzi-ol) - Phase 4: Full Stack & Impact.
+
+## Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Manzi-ol/crm)
+
+The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so it can run on any container host:
+
+```bash
+docker build -t crm .
+docker run -p 8000:8000 -e PORT=8000 crm
+```
